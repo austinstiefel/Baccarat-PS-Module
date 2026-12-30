@@ -1,4 +1,9 @@
+<p align="center">
+  <img width="512" height="512" alt="Baccarat" src="https://github.com/user-attachments/assets/bf1e295f-c863-46f6-8f52-6eaf912a9a20" />
+</p>
+
 # Baccarat-PS-Module
+
 A fun powershell module that allows you to launch a GUI style Baccarat game to play.
 
 ---
