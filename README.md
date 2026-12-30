@@ -86,4 +86,4 @@ Distributed under a **Non-Commercial Modify-and-Share License**:
 * Free to copy, run, study, and modify for personal, educational, or hobby purposes.
 * Commercial distribution, commercial resale, monetization, or bundling into commercial software is strictly prohibited.
 
-For complete terms, see [LICENSE.txt](LICENSE.txt).
+For complete terms, see [LICENSE](https://github.com/austinstiefel/Baccarat-PS-Module/blob/main/LICENSE).
